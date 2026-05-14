@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        font: 12pt Arial;
+      }
+      button {
+        font-size: 14pt;
+        padding: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Calculos em JS</h1>
+    <button onclick="clicou()">Calculo!!</button>
+    <section id="res">
+      <p>O resultado vem aqui...</p>
+    </section>
+
+    <script>
+      function clicou() {
+        let numero = Number(window.prompt("Digite um número: "));
+
+        res.innerHTML = `<p>O número ${numero} vai ser analizado!</p>`;
+        res.innerHTML += `<p>_________________________________________________________________________________________________________________</p>`;
+        res.innerHTML += `<P>O valor absoluto é ${Math.abs(numero)}</P>`;
+        res.innerHTML += `<p>A parte inteira é ${Math.trunc(numero)}</p>`;
+        res.innerHTML += `<p>O valor inteiro mais próximo é ${Math.round(numero)}</p>`;
+        res.innerHTML += `<p>Sua raiz QUADRADA é ${Math.sqrt(numero)}</p>`;
+        res.innerHTML += `<p>Sua raiz CÚBICA é ${Math.cbrt(numero)}</p>`;
+        res.innerHTML += `<p>O valor de ${numero}<sup>2</sup> é ${numero * numero}</p>`;
+        res.innerHTML += `<p>O valor de ${numero}<sup>3</sup> é ${numero * numero * numero}</p>`;
+        res.innerHTML += `<p>O valor de ${numero}<sup>10</sup> é ${numero * numero * numero * numero * numero * numero * numero * numero * numero * numero}</p>`;
+      }
+    </script>
+  </body>
+</html>

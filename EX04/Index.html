@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        font: 12pt Arial;
+      }
+      button {
+        font-size: 12pt;
+        padding: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Trabalhando com dados v2</h1>
+    <button onclick="clicou()">Clique para começar!</button>
+    <section id="resultado">
+      <p>Aqui vai aparecer o resultado...</p>
+    </section>
+
+    <script>
+      function clicou() {
+        let name = window.prompt("Qual seu nome?");
+        let res = window.document.getElementById("resultado");
+        res.innerHTML = `<p>Olá, <strong>${name}</strong>!, é um prazer te receber em meu site!!</p>`;
+      }
+    </script>
+  </body>
+</html>

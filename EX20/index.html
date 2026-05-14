@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        font: 12pt Arial;
+      }
+      button {
+        font-size: 12pt;
+        padding: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Sistema</h1>
+    <button onclick="clicou()">Clique em mim para falar o mês!!</button>
+    <section id="tudo">
+      <p>Obedeça o botão!!</p>
+    </section>
+
+    <script>
+      function clicou() {
+        let mes = window.prompt("Digite em que mês vc está (EX: Agosto)");
+        let tudo = document.getElementById("tudo");
+        if ((mes = "Janeiro")) {
+          tudo.innerHTML = `<p>Segundo o seu mês (${mes}), vc está na estação VERÃO!!</p>`;
+        } else if ((mes = "Fevereiro")) {
+          tudo.innerHTML = `<p>Segundo o seu mês (${mes}), vc está na estação VERÃO!!</p>`;
+        } else if ((mes = "Março")) {
+          tudo.innerHTML = `<p>Segundo o seu mês (${mes}), vc está na estação VERÃO/OUTONO!!</p>`;
+        } else if ((mes = "Abril")) {
+          tudo.innerHTML = `<p>Segundo o seu mês (${mes}), vc está na estação OUTONO!!</p>`;
+        } else if ((mes = "Maio")) {
+          tudo.innerHTML = `<p>Segundo o seu mês (${mes}), vc está na estação OUTONO!!</p>`;
+        } else if ((mes = "Junho")) {
+          tudo.innerHTML = `<p>Segundo o seu mês (${mes}), vc está na estação OUTONO/INVERNO!!</p>`;
+        } else if ((mes = "Julho")) {
+          tudo.innerHTML = `<p>Segundo o seu mês (${mes}), vc está na estação INVERNO!!</p>`;
+        }
+      }
+    </script>
+  </body>
+</html>

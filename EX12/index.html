@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body { font: 12pt Arial; }
+        button { font-size: 12pt; padding: 30px; }
+    </style>
+
+</head>
+<body>
+    <h1>É par ou é ímpar?</h1>
+    <button onclick="examinar()">Clique para iniciar</button>
+    <section id="result">
+        <p>O resultado vai aparecer aqui...</p>
+    </section>
+
+
+
+    
+    <script>
+        function examinar() {
+            let resp 
+            let num = Number(window.prompt("Digite um número: "));
+            if (num % 2 == 0) {
+                resp = `Par`
+            }
+            else {
+                resp = `Impar`
+            }
+
+
+             let res = document.querySelector('section#result')
+            res.innerHTML = `<p>O número ${num} que foi digitado é ${resp}!</p>`
+
+            
+            // res.innerHTML = `<p>O número ${num}é ${}</p>`
+        }
+    </script>   
+</body>
+</html>

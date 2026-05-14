@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        font: 12pt Arial;
+      }
+      button {
+        font-size: 12pt;
+        padding: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>ESCOLHA</h1>
+    <button onclick="clicou()">Clique em mim para ver...</button>
+    <section id="nada">
+      <p>Aqui vai aparecer o resultato da conta!</p>
+    </section>
+
+    <script>
+      function clicou() {
+        let n1 = Number(window.prompt("Escolhe um número!!"));
+        let n2 = Number(window.prompt("Escolha um SEGUNDO número!!"));
+        let cont = Number(
+          window.prompt(
+            "OK, que conta vc deseja fazer? (1)Adição   (2)Multiplicação    (3)Divizão  (4)Subtração?",
+          ),
+        );
+        let nada = document.getElementById("nada");
+
+        if (cont == 1) {
+          nada.innerHTML = `<p>O resultado da conta é: ${n1 + n2}</p>`;
+        } else if (cont == 2) {
+          nada.innerHTML = `<p>O resultado da conta é: ${n1 * n2}</p>`;
+        } else if (cont == 3) {
+          nada.innerHTML = `<p>O resultado da conta é: ${n1 / n2}</p>`;
+        } else if (cont == 4) {
+          nada.innerHTML = `<p>O resultado da conta é: ${n1 - n2}</p>`;
+        }
+      }
+    </script>
+  </body>
+</html>

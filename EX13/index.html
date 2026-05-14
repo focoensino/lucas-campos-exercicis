@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        font: 12pt Arial;
+      }
+      button {
+        font-size: 12pt;
+        padding: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Qual valor é maior?</h1>
+    <button onclick="Numero()">Clique para me informar o valor!!</button>
+    <section id="saida">
+      <p>O resultado vai aparecer aqui...</p>
+    </section>
+
+    <script>
+      function Numero() {
+        let primeiro = Number(window.prompt(`Digite o PRIMEIRO número!!`));
+        let segundo = Number(window.prompt(`Digite o SEGUNDO número!!`));
+
+        let res = document.querySelector("section#saida");
+        if (primeiro > segundo) {
+          res.innerHTML = `<p>Analizando os números informados, o número ${primeiro} é o maior entre os dois!!</p>`;
+        } else if (primeiro < segundo) {
+          res.innerHTML = `<p>Analizando os valores informados, o número ${segundo} é o maior entre os dois!!</p>`;
+        } else {
+          res.innerHTML = `<p>Analizando os valores informados, o número os dois valores informados são iguais!!</p>`;
+        }
+      }
+    </script>
+  </body>
+</html>

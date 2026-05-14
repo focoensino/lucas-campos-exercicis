@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        font: 12pt Arial;
+      }
+      button {
+        font-size: 12pt;
+        padding: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Número aleatório!</h1>
+    <button onclick="gerar()">Clique em mim para gerar um number!!</button>
+    <button onclick="limpar()">Limpar!</button>
+    <section id="numero">
+      <p>O resultado do número aleatório entre 1 e 100 aparecerá aqui...</p>
+    </section>
+
+    <script>
+      function gerar() {
+        let aleatorio = Math.floor(Math.random() * 100) + 1;
+        let numero = document.querySelector("section#numero");
+        numero.innerHTML = `<p>O número que eu pensei foi o ${aleatorio}</p>`;
+      }
+      function limpar() {
+        let numero = document.querySelector("section#numero");
+        numero.innerHTML = `<p>O resultado do número entre 1 e 100 aparecerá aqui...</p>`;
+      }
+    </script>
+  </body>
+</html>

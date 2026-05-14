@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        font: 12pt Arial;
+      }
+      button {
+        font-size: 12pt;
+        padding: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Eu pesnsei em um número! Tente adivinhar!!</h1>
+    <button onclick="gerar()">
+      Clique em mim tentar adivinhar um número!!
+    </button>
+    <section id="adivinhar">
+      <p>A dica para encontrar meu número vai aparecer aqui...</p>
+    </section>
+
+    <script>
+      const aleatorio = Math.floor(Math.random() * 100) + 1;
+      function gerar() {
+        console.log(aleatorio);
+        let chute = Number(window.prompt("Qual vc acha que é o número!!"));
+        let adivinhar = document.querySelector("#adivinhar");
+        if (chute > aleatorio) {
+          adivinhar.innerHTML += `<p>O número que eu pensei é MENOR!! que ${chute}!!</p>`;
+        } else if (chute < aleatorio) {
+          adivinhar.innerHTML += `<p>O número que pensei é MAIOR!! que ${chute}!!</p>`;
+        } else if (chute == aleatorio) {
+          adivinhar.innerHTML += `<p>PARABÉNS!! Você adivinhou!!</p>`;
+        }
+      }
+    </script>
+  </body>
+</html>

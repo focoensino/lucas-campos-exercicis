@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        font: 12pt Arial;
+      }
+      button {
+        font-size: 12pt;
+        padding: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Sistema</h1>
+    <button onclick="clicou()">Clique em mim para ser hakeado!!!</button>
+    <section id="saida">
+      <p>Aqui vai aparecer o resultato do hack!</p>
+    </section>
+
+    <script>
+      function clicou() {
+        let momento = new Date();
+        let saida = document.getElementById("saida");
+        saida.innerHTML = `<p>Hakeamos você e tivemos esses dados: ${momento}</p>`;
+      }
+    </script>
+  </body>
+</html>

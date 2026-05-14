@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        font: 12pt Arial;
+      }
+      button {
+        font-size: 12pt;
+        padding: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Calculando idade!!</h1>
+    <button onclick="idade()">Clique para calcular sua idade!</button>
+    <section id="idade">
+      <p>O resultado vem aqui...</p>
+    </section>
+
+    <script>
+      function idade() {
+        let ano = Number(
+          window.prompt(`Em que ano você foi trazido ao Mundo?`),
+        );
+        let idade = document.getElementById("idade");
+
+        idade.innerHTML = `<p>Calculamos (eu calculei) que você vai fazer (ou já fez) ${2026 - ano} anos!!</p>`;
+      }
+    </script>
+  </body>
+</html>
